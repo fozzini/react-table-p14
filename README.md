@@ -1,56 +1,32 @@
-# simple-table-library
+# table-plugin
 
-> For support for **react <18.0.0**,**react-dom <18.0.0**,**react-scripts <5.0.0**
+🇬🇧 React employee table, published on npm and used in [HRnet](https://github.com/fozzini/P14-HRnet).
 
+🇫🇷 Tableau d'employés React, publié sur npm et utilisé dans [HRnet](https://github.com/fozzini/P14-HRnet).
 
-## Installation
-Run the following command:
-`npm i table-plugin`
+## Features
 
-## Usage
+- Search bar
+- 5 to 100 rows per page
 
-```js
-import React from 'react';
-import Footer from '../components/Footer';
-import Header from '../components/Header';
-import { useSelector } from 'react-redux';
-import TableEmployee from 'table-plugin/dist/TableEmployee';
+## Stack
 
-const EmployeeList = () => {
-  const rows = useSelector(state => state.employeesList);
-  const editable = rows.map(o => ({ ...o }));
-  return (
-    <div>
-      <Header/>
-      <div id="employee-div" className="container">
-        <TableEmployee data={editable}/>
-      </div>
-      <Footer/>
-    </div>
-  );
-};
+React 17
 
-export default EmployeeList;
+## Run it
 
-...
+```bash
+npm install table-plugin
 ```
 
+```jsx
+import TableEmployee from "table-plugin/dist/TableEmployee";
+
+<TableEmployee data={rows} />
 ```
-## CSS
 
-```css
+## Context
 
-.table{
-    display: flex;
-    flex-direction: column;
-    justify-items: center;
-    align-items: center;
-    width: 100%;
-    min-height: 100%;  
-}
-#employee-div{
-    justify-content: flex-start;
-}
-.listTitle {
-    font-size:medium;
-}
+Front-End Developer training at OpenClassrooms, 2021-2022. Brief and mock-ups supplied by OpenClassrooms, code by Florian Foezon.
+
+[foezon.com](https://foezon.com)
