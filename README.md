@@ -4,6 +4,8 @@
 
 🇫🇷 Tableau d'employés React, publié sur npm et utilisé dans [HRnet](https://github.com/fozzini/P14-HRnet).
 
+<p dir="rtl">🇸🇦 جدول موظفين لـ React، منشور على npm ومستخدم في <a href="https://github.com/fozzini/P14-HRnet">HRnet</a>.</p>
+
 ## Features
 
 - Search bar
